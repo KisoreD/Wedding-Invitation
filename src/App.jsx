@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import './App.css'
-import coupleIllustration from './assets/couple-illustration.png'
+import coupleIllustration from './assets/WhatsApp Image 2026-12-12 at 7.23.07 PM.jpeg'
 
 const weddingDate = new Date('2027-01-24T07:00:00+05:30')
 const venue = '10.903849, 78.698715'
@@ -103,7 +103,7 @@ function App() {
 
       <section className="closing"><div className="closing-inner reveal"><div className="ornament">❧ ❦ ❧</div><p className="eyebrow">A NEW CHAPTER BEGINS</p><h2>Your presence is our greatest blessing</h2><p>We look forward to celebrating these special moments with you.</p><h3>Goutham <span>&</span> Sindhuja</h3><div className="closing-date">23 — 24 JANUARY 2027</div><div className="ornament closing-flourish">✧ ❦ ✧</div></div></section>
     </main>
-    <footer><span>♥</span> Made with love for Goutham & Sindhuja · 23–24 January 2027</footer>
+   
   </div>
 }
 
